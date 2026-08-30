@@ -16,9 +16,8 @@ I focus on protecting identities, access, and data through modern security tooli
 - **Frameworks & Compliance:** e.g., NIST, ISO 27001, GRC
 - **Scripting:** e.g., PowerShell, KQL, SPL
 ### 📌 Featured Projects
-- **[Project Name]** — one-line description. [Repo link]
-- **[Project Name]** — one-line description. [Repo link]
-- **[Project Name]** — one-line description. [Repo link]
+- **[Project Name]** — Templates used through my Repos and various other areas. [[Templates](https://github.com/MinaZ3r0/Template)]
+- **[Project Name]** — Small navigation helper for Project Zomboid [[ProjectZomboid RAM helper](https://github.com/MinaZ3r0/ProjectZomboid_RamHelper)]
 ### 📈 Currently Learning
 - e.g., Advanced Entra ID governance, threat hunting, SC-500
 ### 📫 Let's Connect
